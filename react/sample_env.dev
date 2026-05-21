@@ -1,0 +1,10 @@
+# NOTE: variable MUST start with REACT_APP_
+
+HTTPS=true
+REACT_APP_ENV = "dev"
+REACT_APP_API_URL=http://localhost:8000/
+REACT_APP_WEB_URL=https://localhost:3000/
+REACT_APP_API_STORAGE=http://localhost:8000/storage/
+REACT_APP_MIX_API_URL=http://localhost:8000/api/
+
+REACT_APP_SESSION_ENCRYPT_KEY = "TriQlo4dmIn"

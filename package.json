@@ -1,0 +1,26 @@
+{
+  "name": "triqlo-metaphysic",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+		"start": "concurrently \"npm run start:react\" \"npm run start:server\"",
+		"start:react": "cd react && npm run start:dev",
+		"start:server": "cd node && npm run dev",
+		"build": "react-scripts build",
+		"test": "react-scripts test",
+		"eject": "react-scripts eject",
+		"heroku-postbuild": "npm run build",
+		"lint": "eslint .",
+		"lint:fix": "eslint . --fix",
+		"prestart:server": "echo Starting server...",
+		"prestart:react": "echo Starting react...",
+		"error": "echo Error: port 8321 is already in use. Trying another port... && PORT=8322 npm run start:server",
+		"start:server:retry": "on-port --port 8322 -- npm run start:server",
+		"start:server:watch": "nodemon server.js --watch server"
+	},
+  "dependencies": {
+    	"concurrently": "^6.4.0"
+  }
+}
